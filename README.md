@@ -30,15 +30,3 @@ yarn dev
 # or
 pnpm dev
 ```
-
-```md
-## License
-
-This project is licensed under the **CC BY-NC 4.0** License – you are free to use, modify, and share this project **for non-commercial purposes only**.
-
-My lib © 2025 by Bohdan Ulich is licensed under CC BY-NC 4.0
-
-## Contributing
-
-Contributions are welcome! Please open an issue or submit a pull request.
-```
